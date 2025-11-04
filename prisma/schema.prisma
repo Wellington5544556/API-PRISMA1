@@ -1,4 +1,3 @@
-
 datasource db {
   provider = "sqlite" // ou "postgresql" se quiser usar Postgres
   url      = "file:./dev.db" // caminho para o banco SQLite
